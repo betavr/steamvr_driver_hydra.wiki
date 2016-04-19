@@ -17,7 +17,7 @@ This project is a fork of Valve's legacy Hydra driver.
 
 ## Button mapping
 
-Vive | Hydra
+Vive wand | Hydra
 ----|----
 System button | Middle button
 Application menu button | Button 4
