@@ -15,5 +15,5 @@ This project is a fork of Valve's legacy Hydra driver.
 
 ## Known problems:
 
-- The right system buttons seems to not work. Investigating in progress.
+- The right system button doesn't work.
 
