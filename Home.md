@@ -5,7 +5,9 @@ This project is a fork of Valve's legacy Hydra driver.
 ## Binary snapshots
 - v1.0 (16.04.19)
   - Fixed support for latest OpenVR SDK
-  - Download: https://mega.nz/#!UtgFXLaL!6NIarJ1kM9AjDH0ZXxR4-UTdO9FOLldqH2hRQDpchME
+  - Download: 
+    - With hydra rendermodel: https://mega.nz/#!UtgFXLaL!6NIarJ1kM9AjDH0ZXxR4-UTdO9FOLldqH2hRQDpchME
+    - With vive wand rendermodel: https://mega.nz/#!xxhyAaIb!CdaGQrSTZwK-kKTvZGtCmOEjaG21B3Eg4zHMvFLCwqs
 
 ## Installation
 
