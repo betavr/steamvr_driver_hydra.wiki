@@ -17,5 +17,4 @@ This project is a fork of Valve's legacy Hydra driver.
 
 ## Known problems:
 
-- The system button on the controller may not work when the joystick is not centered perfectly.
-
+- The system button on the controller may not work when the joystick is not centered perfectly. To make it work, move the joystick around a little then release it. Retry until you find a position that works.
