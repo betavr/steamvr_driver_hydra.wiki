@@ -29,4 +29,8 @@ Dual action trigger | Analog trigger, dual action emulated near the bottom of th
 
 ## Known problems:
 
-- The system button on the controller may not work when the joystick is not centered perfectly. To make it work, move the joystick around a little then release it. Retry until you find a position that works.
+- Steam can't find the driver dll (Error 103).
+  - Download and install the Visual C++ Redistributable for Visual Studio 2015 (x86 version): https://www.microsoft.com/en-us/download/details.aspx?id=48145
+
+- The system button on the controller may not work when the joystick is not centered perfectly.
+  - This is a problem with the deadzone settings of the joysticks. As a temporary fix, you can move the joystick around a little then release it. Retry until you find a position that works.
