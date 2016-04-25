@@ -16,7 +16,7 @@ Grip button | Bumper
 Touchpad button | Joystick button
 Horizontal axis of the touchpad | Joystick x
 Vertical axis of the touchpad | Joystick y
-Dual action trigger | Analog trigger, dual action emulated near the bottom of the travel
+Hybrid analog-digital trigger | Only analog trigger, with emulated button press at the bottom of the travel
 
 ## Known problems:
 
