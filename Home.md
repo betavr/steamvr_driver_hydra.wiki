@@ -1,6 +1,6 @@
 # Welcome to the Steamvr Hydra Driver wiki! 
 
-This project is a fork of Valve's legacy Hydra driver. The main goal is to provide binary installers, make existing features configurable, and also add additional funcionality.
+This project is a fork of Valve's Hydra driver. The main goal is to provide binary installers, make existing features configurable, and also add additional funcionality.
 
 ## Installation
 
