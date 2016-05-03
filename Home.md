@@ -6,7 +6,9 @@ This project is a fork of Valve's Hydra driver. The main goal is to provide bina
 
 Download and run the latest installer from https://github.com/betavr/steamvr_driver_hydra/releases/latest. 
 
-For more information on how to use SteamVR with the Hydra, _including correctly setting up your play area orientation_, please visit this page (thanks to reddit user [/u/peterept](https://www.reddit.com/user/peterept)): [Play Vive VR room-scale games with the Oculus Rift + Razer Hydra Motion Controllers](http://talesfromtherift.com/play-vive-vr-room-scale-games-with-the-oculus-rift-razer-hydra-motion-controllers/)
+For more information on how to use SteamVR with the Hydra, _including correctly setting up your play area orientation_, please visit this page (thanks to reddit user [/u/peterept](https://www.reddit.com/user/peterept)):
+
+[Play Vive VR room-scale games with the Oculus Rift + Razer Hydra Motion Controllers](http://talesfromtherift.com/play-vive-vr-room-scale-games-with-the-oculus-rift-razer-hydra-motion-controllers/)
 
 
 ## Button mapping
