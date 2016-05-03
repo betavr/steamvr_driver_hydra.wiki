@@ -18,6 +18,9 @@ Horizontal axis of the touchpad | Joystick x
 Vertical axis of the touchpad | Joystick y
 Hybrid analog-digital trigger | Analog trigger, with emulated button press at the bottom of the travel
 
+## Extra features:
+- `IMU emulation`: this feature enables the user to throw things with the controller. Since this introduces a considerable amount of jitter - even when the controllers are stationary - it is not enabled by default. To enable it, you have to press `BUTTON 1` on each controller.
+
 ## Known problems:
 
 - Steam can't find the driver dll (Error 103).
