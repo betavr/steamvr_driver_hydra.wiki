@@ -10,6 +10,12 @@ For more information on how to use SteamVR with the Hydra, _including correctly 
 
 [Play Vive VR room-scale games with the Oculus Rift + Razer Hydra Motion Controllers](http://talesfromtherift.com/play-vive-vr-room-scale-games-with-the-oculus-rift-razer-hydra-motion-controllers/)
 
+## Usage:
+The Hydra is almost identical to the Vive wands in functionality, but there are 2 differences:
+
+- **Touchpad vs Joystick.** Some of the games require the player to place a thumb on the touchpad without pressing it. Doing this gesture with the joystick isn't possible, so the **`Hold Thumbpad`** feature was added to the driver. You can press **`BUTTON3`** to use it.
+
+- **IMU vs No IMU.** The hydra doesn't have an inertial measurement unit, so **`IMU emulation`** was needed to be added. This feature enables the user to throw things around in games that rely on this data (e.g. The Lab). Since this introduces a considerable amount of jitter - even when the controllers are stationary - it is not enabled by default. You can enable it by pressing **`BUTTON 1 + BUTTON 2 COMBINED`** on each controller.
 
 ## Button mapping
 
@@ -23,8 +29,6 @@ Horizontal axis of the touchpad | Joystick x
 Vertical axis of the touchpad | Joystick y
 Hybrid analog-digital trigger | Analog trigger, with emulated button press at the bottom of the travel
 
-## Extra features:
-- `IMU emulation`: this feature enables the user to throw things with the controller. Since this introduces a considerable amount of jitter - even when the controllers are stationary - it is not enabled by default. To enable it, you have to press `BUTTON 1` on each controller. When this mode is active, you can also toggle the calculation of angular velocity with `BUTTON 2` (enabled by default when IMU emulation is enabled).
 
 ## Known problems:
 
