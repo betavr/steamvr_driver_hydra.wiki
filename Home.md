@@ -32,8 +32,6 @@ Hybrid analog-digital trigger | Analog trigger, with emulated button press at th
 
 ## Known problems:
 
-- Steam can't find the driver dll (Error 103).
-  - Download and install the Visual C++ Redistributable for Visual Studio 2015 (x86 version): https://www.microsoft.com/en-us/download/details.aspx?id=48145
+`Steam can't find the driver dll (Error 103):` Download and install the Visual C++ Redistributable for Visual Studio 2015 (x86 version): https://www.microsoft.com/en-us/download/details.aspx?id=48145
 
-- The system button on the controller may not work when the joystick is not centered perfectly.
-  - This is a problem with the deadzone settings of the joysticks. As a temporary fix, you can move the joystick around a little then release it. Retry until you find a position that works.
+`The system button on the controller may not work when the joystick is not centered perfectly:` This is a problem with the deadzone settings of the joysticks. As a temporary fix, you can move the joystick around a little then release it. Retry until you find a position that works. Or if your joystick is particularly bad at centering, you can increase the deadzone by editing the steamvr.vrsettings key "joystickDeadzone".
