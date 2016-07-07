@@ -6,7 +6,7 @@ This project is a fork of Valve's Hydra driver. The main goal is to provide bina
 
 Please don't open issues related to any of these games.
 
-**If you have purchased a game on this list only to play with the Hydra, then we can only recommend requesting a refund.**
+**If you have purchased a game on this list only to play with the Hydra, then we recommend you to request a refund.**
 
 Title | Developer | Reason
 ----|----|----
