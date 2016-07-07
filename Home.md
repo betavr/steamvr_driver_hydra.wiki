@@ -2,6 +2,19 @@
 
 This project is a fork of Valve's Hydra driver. The main goal is to provide binary installers, make existing features configurable, and also add additional funcionality.
 
+## List of unsupported games
+
+Please don't open issues related to these games.
+
+**If you have purchased a game on this list only to play with the Hydra, then we can only recommend requesting a refund.**
+
+Title | Developer | Reason
+----|----|----
+[The Gallery - Episode 1: Call of the Starseed](http://store.steampowered.com/app/270130) | Cloudhead Games | Generic VR (non-Vive) motion controllers are unusable in this game. The developers stated this is a decision made by them to disallow all Oculus headset owners to play until the Touch is publicly available. See [this thread](http://steamcommunity.com/app/270130/discussions/0/351660338732546659/) for more information. 
+
+
+
+
 ## Installation
 
 Download and run the latest installer from https://github.com/betavr/steamvr_driver_hydra/releases/latest. 
