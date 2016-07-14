@@ -15,6 +15,7 @@ Title | Developer | Reason
 [The Nest](http://store.steampowered.com/app/473910/) | invrse studios | controllers not detected
 [Out of Ammo](http://store.steampowered.com/app/451840/) | RocketWerkz | controllers not detected
 [Lightblade VR](http://store.steampowered.com/app/477270/) | Andreas Hager Gaming | controllers not detected
+[Raw Data](http://store.steampowered.com/app/436320/) | Survios | controllers not working correctly
 
 ## Installation
 
