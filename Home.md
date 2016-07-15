@@ -11,7 +11,7 @@ Please don't open issues related to any of these games.
 Title | Developer | Reason
 ----|----|----
 [The Gallery - Episode 1: Call of the Starseed](http://store.steampowered.com/app/270130) | Cloudhead Games | Generic VR (non-Vive) motion controllers are unusable in this game. The developers stated this is a decision made by them to disallow all Oculus headset owners to play until the Touch is publicly available. See [this thread](http://steamcommunity.com/app/270130/discussions/0/351660338732546659/) for more information. 
-[Raw Data](http://store.steampowered.com/app/436320/) | Survios | Hydra is detected, but doesn't work correctly (?)
+[Raw Data](http://store.steampowered.com/app/436320/) | Survios | Hands ingame don't move along with the hydras (rotation does work somewhat), left trigger activates right trigger
 
 ## Installation
 
