@@ -11,6 +11,8 @@ Title | Developer
 [The Nest](http://store.steampowered.com/app/473910/) | invrse studios
 [Out of Ammo](http://store.steampowered.com/app/451840/) | RocketWerkz
 [Lightblade VR](http://store.steampowered.com/app/477270/) | Andreas Hager Gaming
+[Pool Nation VR](http://store.steampowered.com/app/269170/) | Cherry Pop Games, Perilous Orbit
+[The Path of Greatest Resistance](http://store.steampowered.com/app/499400/) | RealityRig
 
 To enable compatibility mode for a particular game follow these steps:
 
