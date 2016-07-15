@@ -3,7 +3,7 @@
 This project is a fork of Valve's Hydra driver. The main goal is to provide binary installers, make existing features configurable, and also add additional funcionality.
 
 ## Compatibility mode needed for UE4 games
-The games in the following list are built with Unreal Engine 4, and currently need to be run in "Windows 7 Compatibility Mode" in order for the hydra to be detected ingame:
+Games in the following list are built with Unreal Engine 4, and currently need to be run in "Windows 7 Compatibility Mode" in order for the hydra to be detected ingame:
 
 Title | Developer
 ----|----
