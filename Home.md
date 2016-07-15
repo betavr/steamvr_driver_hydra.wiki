@@ -14,7 +14,7 @@ Title | Developer
 [Pool Nation VR](http://store.steampowered.com/app/269170/) | Cherry Pop Games, Perilous Orbit
 [The Path of Greatest Resistance](http://store.steampowered.com/app/499400/) | RealityRig
 
-To enable compatibility mode for a particular game follow these steps:
+### To enable compatibility mode for a particular game follow these steps:
 
 1. Go to your game's install folder (C:\SteamLibrary\SteamApps\common\...)
 2. Right click on the executable and select "Properties" from the drop down menu.
