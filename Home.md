@@ -2,6 +2,18 @@
 
 This project is a fork of Valve's Hydra driver. The main goal is to provide binary installers, make existing features configurable, and also add additional funcionality.
 
+## Compatibility for UE4 games
+Some games built with Unreal Engine 4 needs to be run in "Windows 7 Compatibility Mode".
+
+1. Go to your game's install folder (C:\SteamLibrary\SteamApps\common\...)
+2. Right click on the executable and select "Properties" from the drop down menu.
+3. Click on the "Compatibility" tab
+4. Click the box for "Run this game in compatibility mode for:
+5. Choose "Windows 7" from the drop down.
+
+
+
+
 ## List of unsupported games
 
 Please don't open issues related to any of these games.
