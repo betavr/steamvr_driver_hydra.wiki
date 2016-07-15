@@ -11,7 +11,12 @@ Some games built with Unreal Engine 4 needs to be run in "Windows 7 Compatibilit
 4. Click the box for "Run this game in compatibility mode for:
 5. Choose "Windows 7" from the drop down.
 
-
+Title | Developer
+----|----
+[NVIDIA® VR Funhouse](http://store.steampowered.com/app/468700/) | Lightspeed Studios™
+[The Nest](http://store.steampowered.com/app/473910/) | invrse studios
+[Out of Ammo](http://store.steampowered.com/app/451840/) | RocketWerkz
+[Lightblade VR](http://store.steampowered.com/app/477270/) | Andreas Hager Gaming
 
 
 ## List of unsupported games
