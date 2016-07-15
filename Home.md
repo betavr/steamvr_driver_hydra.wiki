@@ -11,10 +11,6 @@ Please don't open issues related to any of these games.
 Title | Developer | Reason
 ----|----|----
 [The Gallery - Episode 1: Call of the Starseed](http://store.steampowered.com/app/270130) | Cloudhead Games | Generic VR (non-Vive) motion controllers are unusable in this game. The developers stated this is a decision made by them to disallow all Oculus headset owners to play until the Touch is publicly available. See [this thread](http://steamcommunity.com/app/270130/discussions/0/351660338732546659/) for more information. 
-[NVIDIA® VR Funhouse](http://store.steampowered.com/app/468700/) | Lightspeed Studios™ | no generic SteamVR controller support
-[The Nest](http://store.steampowered.com/app/473910/) | invrse studios | no generic SteamVR controller support
-[Out of Ammo](http://store.steampowered.com/app/451840/) | RocketWerkz | no generic SteamVR controller support
-[Lightblade VR](http://store.steampowered.com/app/477270/) | Andreas Hager Gaming | no generic SteamVR controller support
 [Raw Data](http://store.steampowered.com/app/436320/) | Survios | Hydra is detected, but doesn't work correctly (?)
 
 ## Installation
