@@ -1,4 +1,4 @@
-# Welcome to the Steamvr Hydra Driver wiki! 
+# Welcome to the SteamVR (aka OpenVR) Hydra Driver wiki! 
 
 This project is a fork of Valve's Hydra driver. The main goal is to provide binary installers, make existing features configurable, and also add additional funcionality.
 
