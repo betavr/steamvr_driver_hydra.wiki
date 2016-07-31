@@ -33,16 +33,15 @@ Title | Developer | Reason
 
 ## Installation
 
-To install the driver on Steam: http://store.steampowered.com/app/491380/
+SteamVR users can install the driver directly from Steam: http://store.steampowered.com/app/491380/
 
-OpenVR users can download the latest compiled binaries, and install it manually: https://github.com/betavr/steamvr_driver_hydra/releases/latest
+OpenVR users need to download the latest compiled binaries, and install it manually: https://github.com/betavr/steamvr_driver_hydra/releases/latest
 
 For more information on how to use SteamVR with the Hydra, _including correctly setting up your play area orientation_, please visit this page (thanks to reddit user [/u/peterept](https://www.reddit.com/user/peterept)):
 
 [Play Vive VR room-scale games with the Oculus Rift + Razer Hydra Motion Controllers](http://talesfromtherift.com/play-vive-vr-room-scale-games-with-the-oculus-rift-razer-hydra-motion-controllers/)
 
-## Usage:
-The Hydra is almost identical to the Vive wands in functionality, but there are 2 differences:
+## Compatibility:
 
 - **Touchpad vs Joystick.** Some of the games require the player to place a thumb on the touchpad without pressing it. Doing this gesture with the joystick isn't possible, so the **`Hold Thumbpad`** feature was added to the driver. You can press **`BUTTON3`** to use it.
 
