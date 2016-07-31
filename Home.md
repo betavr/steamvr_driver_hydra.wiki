@@ -41,9 +41,9 @@ For more information on how to use SteamVR with the Hydra, _including correctly 
 
 [Play Vive VR room-scale games with the Oculus Rift + Razer Hydra Motion Controllers](http://talesfromtherift.com/play-vive-vr-room-scale-games-with-the-oculus-rift-razer-hydra-motion-controllers/)
 
-## Compatibility:
+## Compatibility
 
-- **Touchpad vs Joystick.** Some of the games require the player to place a thumb on the touchpad without pressing it. Doing this gesture with the joystick isn't possible, so the **`Hold Thumbpad`** feature was added to the driver. You can press **`BUTTON3`** to use it.
+- **Touchpad vs Joystick.** Some of the games require the player to place a thumb on the touchpad without pressing it. Doing this gesture with the joystick isn't possible, so the **`Hold Thumbpad`** feature was added to the driver. Press and hold **`BUTTON3`** to activate it, then use the joy to make a gesture.
 
 ## Button mapping
 
